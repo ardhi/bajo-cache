@@ -1,5 +1,9 @@
 <p><img alt="Bajo Ecosystem" src="static/logo-ecosystem.png" height="200" /></p>
 
+# bajo-cache
+
+Official plugin for caching in the [Bajo Framework](https://ardhi.github.io/bajo). It provides a simple and efficient way to cache data, improving the performance of your applications.
+
 ## Hire Me
 
 If you have a Bajo Framework-based project and need a professional service or assistance, please <a href="https://github.com/ardhi#professional-service">click here</a>. I'd be happy to work on it at a competitive price and with fast turnaround!

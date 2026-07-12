@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-07-12
+
+- [2.8.0] Update documentations
+
 ## 2026-06-10
 
 - [2.7.1] Bug fix in many places if cache's key is missing

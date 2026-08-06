@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-08-06
+
+- [2.9.0] Update `start()` to use the new `app.lib.setInterval()`
+
 ## 2026-07-12
 
 - [2.8.0] Update documentations

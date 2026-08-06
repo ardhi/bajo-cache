@@ -52,10 +52,11 @@ async function factory (pkgName) {
      * @returns {Promise<void>}
      */
     start = async () => {
+      const { setInterval } = this.app.lib
       const store = this.app.dobo ? new Store(this) : undefined
       this.instance = new Keyv({ store })
       const fn = removeExpired.bind(this)
-      setInterval(fn, this.config.removeExpiredDur)
+      await setInterval(fn, this.config.removeExpiredDur, { lockFile: 'removeExpired', scope: this })
     }
 
     /**
@@ -116,7 +117,6 @@ async function factory (pkgName) {
 
     /**
      * Sync cached items.
-     *
      * @async
      * @method
      * @param {Object} [opts={}] - Options for syncing cache

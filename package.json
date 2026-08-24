@@ -1,6 +1,6 @@
 {
   "name": "bajo-cache",
-  "version": "2.9.0",
+  "version": "2.10.0",
   "description": "Cache Engine for Bajo Framework",
   "main": "index.js",
   "scripts": {

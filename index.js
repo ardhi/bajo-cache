@@ -55,8 +55,7 @@ async function factory (pkgName) {
       const { startInterval } = this.app.lib
       const store = this.app.dobo ? new Store(this) : undefined
       this.instance = new Keyv({ store })
-      const fn = removeExpired.bind(this)
-      startInterval(fn, this.config.removeExpiredDur, 'removeExpired')
+      startInterval(removeExpired, this.config.removeExpiredDur, { lockFile: 'removeExpired', scope: this })
     }
 
     /**
